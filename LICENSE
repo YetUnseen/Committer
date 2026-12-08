@@ -1,0 +1,67 @@
+Committer Proprietary Software License
+
+Copyright (c) 2026 Taha Toprak Ermiş (YetUnseen).
+All Rights Reserved.
+
+1. Ownership
+The Committer Android application (package ID: dev.committer.app), including its
+compiled binaries, user interface, design, branding, documentation, and original
+assets (collectively, the "Software"), is the proprietary property of Taha Toprak
+Ermiş ("Author"). Except for the limited license expressly granted below, all
+right, title, and interest in and to the Software are reserved by the Author.
+
+2. Limited End-User License
+Subject to your compliance with these terms, the Author grants you a personal,
+non-exclusive, non-transferable, non-sublicensable, revocable license to download,
+install, and run unmodified official binary releases of the Software obtained
+exclusively from the official GitHub Releases page
+(https://github.com/YetUnseen/Committer/releases) on Android devices that you own
+or control, solely for your personal, non-commercial use.
+
+3. Restrictions
+Except to the extent expressly permitted by applicable mandatory law, you may not:
+  (a) copy, redistribute, mirror, repackage, publish, sell, rent, lease, or
+      sublicense the Software or any binary release to any third party without
+      prior written permission from the Author;
+  (b) modify, adapt, translate, or create derivative works based upon the Software;
+  (c) reverse engineer, decompile, disassemble, or otherwise attempt to derive
+      the source code or underlying implementation of the Software;
+  (d) remove, alter, or obscure any copyright, trademark, or proprietary notices
+      contained in or displayed by the Software; or
+  (e) use the Software or its name, logo, or branding to imply endorsement or
+      affiliation with the Author without prior written consent.
+
+4. Third-Party Open-Source Components
+The Software incorporates third-party open-source libraries and font assets. The
+Author does NOT claim copyright or exclusive ownership over any third-party
+components. All third-party components remain the property of their respective
+copyright holders and continue to be licensed under their original open-source
+licenses, including:
+  - AndroidX / Jetpack Compose, Navigation, Room, Lifecycle, Activity, Core KTX,
+    Biometric, Browser, SplashScreen, Kotlin standard library, Kotlinx Coroutines,
+    Kotlinx Serialization, Dagger Hilt, Retrofit, OkHttp, and Coil:
+    Apache License, Version 2.0 (https://www.apache.org/licenses/LICENSE-2.0)
+    (applicable third-party notices bundled under META-INF/ inside the APK)
+  - Liberation Serif font family:
+    SIL Open Font License, Version 1.1 (https://openfontlicense.org/)
+    (full license text bundled in the APK at assets/licenses/LiberationFonts-OFL.txt)
+
+Nothing in this License restricts any rights granted to you under the applicable
+open-source licenses of those third-party components.
+
+5. Disclaimer of Warranty
+THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT.
+
+6. Limitation of Liability
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE AUTHOR
+BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR
+PUNITIVE DAMAGES, OR ANY LOSS OF DATA, PROFITS, OR REVENUE, ARISING OUT OF OR IN
+CONNECTION WITH YOUR USE OF OR INABILITY TO USE THE SOFTWARE, EVEN IF ADVISED OF
+THE POSSIBILITY OF SUCH DAMAGES.
+
+7. Trademarks and Non-Affiliation
+"GitHub" and related marks are trademarks of GitHub, Inc. Committer is an
+independent application and is not affiliated with, endorsed by, or sponsored by
+GitHub, Inc.
