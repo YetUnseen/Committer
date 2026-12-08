@@ -8,11 +8,11 @@
 
 ## Features
 
-- **Discover** — Browse Trending, Popular, and Fresh repositories from GitHub with language filters and pull-to-refresh feed rotation.
+- **Discover** — Browse Trending, Popular, and Fresh repositories from GitHub with language filters, pull-to-refresh feed rotation, and automatic refresh when returning to the app.
 - **Intelligent Search** — Find repositories using natural technical terminology (such as `temp root`, `samsung debloat`, `custom rom`, or `github actions`) with local relevance ranking, match-reason indicators, and a one-tap `Smart` / `Exact` mode toggle, plus developer search and `@owner` / `#topic` / `lang:` qualifiers.
 - **Editorial README Reader** — Off-main-thread Markdown rendering with a Table of Contents bottom sheet, `#anchor` heading scrolling, collapsible `<details>` sections, one-tap code copying, fullscreen pinch-to-zoom image viewer, language breakdown bar, and one-tap `git clone` copying.
 - **Offline Library & Collections** — Bookmark repositories into custom collections with automatic offline README caching and Undo support.
-- **Optional GitHub Sign-In** — Browse publicly without an account, or sign in optionally with GitHub (OAuth PKCE) to raise GitHub API rate limits, star repositories, view your profile stats, and edit your GitHub profile directly from the app.
+- **Optional GitHub Sign-In** — Browse publicly without an account, or sign in optionally with GitHub (OAuth PKCE) to raise GitHub API rate limits, star repositories, view your profile stats, and edit your GitHub profile (name, bio, website, location, company, and X/Twitter handle) directly from the app.
 - **On-Device Security** — Optional biometric / device-credential app lock with configurable auto-lock timeout (`Immediate`, `30s`, `1 min`, `5 min`), screenshot/Recents protection (`FLAG_SECURE`), and Android Keystore (AES-GCM) encryption for stored credentials.
 
 ---
@@ -26,19 +26,19 @@
 
 ## Download & Installation
 
-1. Open the [Releases](https://github.com/YetUnseen/Committer/releases) page and download `app-release.apk` from the `v1.0.0` release.
+1. Open the [Releases](https://github.com/YetUnseen/Committer/releases) page and download `app-release.apk` from the `v1.0.1` release.
 2. *(Recommended)* Verify the SHA-256 checksum of `app-release.apk` before installing.
 3. On your Android device, open `app-release.apk` and allow installation from your browser or file manager when prompted.
 
-### v1.0.0 Verification
+### v1.0.1 Verification
 
 | Field | Value |
 |---|---|
 | **Release Asset** | `app-release.apk` |
-| **Version** | `1.0.0` (`versionCode 1`) |
+| **Version** | `1.0.1` (`versionCode 2`) |
 | **Package ID** | `dev.committer.app` |
 | **APK Size** | `5,308,896` bytes (~5.06 MB) |
-| **APK SHA-256** | `bf19542e66a88a35450807cf3cb3a9e89b5dfe60dbad0d613cc9a8a579ea91b6` |
+| **APK SHA-256** | `e2fd0b850d05579ddcd8dedba2d04e81353c0a12da6ab4a2e79d2ada43ccdbdc` |
 | **Signing Certificate SHA-256** | `048c191dec38395804292843ab1d024915f666f3d25abbe96b8224e7238d7236` |
 
 Verify the SHA-256 checksum before installing:
