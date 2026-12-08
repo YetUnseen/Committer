@@ -38,7 +38,7 @@
 | **Version** | `1.0.1` (`versionCode 2`) |
 | **Package ID** | `dev.committer.app` |
 | **APK Size** | `5,308,896` bytes (~5.06 MB) |
-| **APK SHA-256** | `e2fd0b850d05579ddcd8dedba2d04e81353c0a12da6ab4a2e79d2ada43ccdbdc` |
+| **APK SHA-256** | `e21665f6301ffe0d93fa64e80c8513a127a147d9ac3f6aa03f07aea214abb6d3` |
 | **Signing Certificate SHA-256** | `048c191dec38395804292843ab1d024915f666f3d25abbe96b8224e7238d7236` |
 
 Verify the SHA-256 checksum before installing:
